@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sfondi eventi Domeo</title>
+  <link rel="icon" href="assets/brand/icona-blu.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <img class="top__logo" src="assets/brand/logo-blu.png" alt="Domeo">
+    <span class="top__title">Sfondi eventi</span>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">Sfondo per la schermata di blocco</p>
+      <h1>Scegli l'evento e scarica lo sfondo</h1>
+      <p class="lead">Il QR code salva il tuo contatto nella rubrica di chi lo inquadra.</p>
+    </section>
+
+    <form class="controls" id="controls">
+      <label>Evento
+        <select id="event"></select>
+      </label>
+      <label>Telefono
+        <select id="phone"></select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="lock" checked>
+        Mostra orologio
+      </label>
+    </form>
+
+    <section class="gallery" id="gallery"></section>
+
+    <section class="help">
+      <h2>Come impostare lo sfondo</h2>
+      <ol>
+        <li><strong>iPhone:</strong> tocca "Scarica", poi "Salva immagine". In Foto apri l'immagine, tocca Condividi &gt; "Usa come sfondo".</li>
+        <li><strong>Android:</strong> tocca "Scarica". In Galleria apri l'immagine, tocca ⋮ &gt; "Imposta come sfondo" &gt; "Schermata di blocco".</li>
+      </ol>
+    </section>
+  </main>
+
+  <template id="card">
+    <article class="card">
+      <div class="phone">
+        <canvas></canvas>
+        <div class="lock" aria-hidden="true">
+          <div class="lock__island"></div>
+          <div class="lock__date"></div>
+          <div class="lock__time">9:41</div>
+          <div class="lock__btn lock__btn--left"></div>
+          <div class="lock__btn lock__btn--right"></div>
+          <div class="lock__bar"></div>
+        </div>
+      </div>
+      <div class="card__foot">
+        <span class="card__name"></span>
+        <button type="button" class="btn">Scarica</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="js/brand-assets.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
